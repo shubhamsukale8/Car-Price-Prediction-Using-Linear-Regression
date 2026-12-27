@@ -28,6 +28,13 @@ car prices based on input features.
 8. Model Evaluation
 9. Check Assumption
 
+## Model Evaluation
+- R-squared (R2)
+- Adj_Rsquare(Adj_R2)
+- Mean Squared Error (MSE)
+- Root Mean Squared Error (RMSE)
+- Mean Absolute percentage Error(MAPE)
+
 ## Results
 The model predicts car prices based on
 the selected independent variables.
